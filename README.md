@@ -23,16 +23,24 @@ and provides a **fast interactive UI**, **explainable evidence**, and a **downlo
 ## 🖥️ User Interface Preview
 
 ### Ask a business question
-![Ask a question](assets/screenshots/ui-question.png)
+Ask a question
+<img width="1280" height="428" alt="image" src="https://github.com/user-attachments/assets/25c39d38-4f74-47dc-ab7c-e4cabdbf44e6" />
+
 
 ### AI-generated answer
-![Agent answer](assets/screenshots/ui-answer.png)
+Agent answer
+<img width="1908" height="970" alt="image" src="https://github.com/user-attachments/assets/9a960e0e-a61a-4f57-920d-e14ec96b423e" />
+
 
 ### Structured evidence & risk analysis
-![Structured evidence](assets/screenshots/ui-evidence.png)
+<img width="1917" height="999" alt="image" src="https://github.com/user-attachments/assets/511d4cf8-e399-4432-b0d5-f934f39f22a3" />
+<img width="1916" height="1018" alt="image" src="https://github.com/user-attachments/assets/fbd84f0d-3be1-4d73-94f6-9a4167e194a8" />
+
+
 
 ### Downloadable business report
-![Download report](assets/screenshots/ui-report-download.png)
+<img width="1919" height="708" alt="image" src="https://github.com/user-attachments/assets/29a618e1-0e82-4f14-a08f-1803f8841c90" />
+
 
 ---
 
