@@ -1,211 +1,139 @@
-📊 Customer Churn Analysis Agent
+# 📊 Customer Churn Analysis Agent
 
-An end-to-end AI-powered customer churn analysis system that combines:
+An **end-to-end AI-powered analytics application** that transforms raw customer data into  
+**actionable business insights** using machine learning, risk segmentation, and LLM-based reasoning.
 
-classical machine learning (Logistic Regression, Random Forest)
+The project is designed for **business stakeholders** (marketing, retention, product teams)  
+and provides a **fast interactive UI**, **explainable evidence**, and a **downloadable report**.
 
-automated risk segmentation
+---
 
-business-friendly visual analytics
+## 🚀 Key Features
 
-LLM-based reasoning for actionable recommendations
+- 📈 **Churn prediction model** (Logistic Regression / Random Forest)
+- 🎯 **Risk segmentation** (low / medium / high churn risk)
+- 📊 **Marketing-friendly tables & charts**
+- 🧠 **LLM-based business reasoning** grounded strictly in model evidence
+- 📑 **Auto-generated analytical report** (Markdown)
+- ⚡ **Cached analysis** for fast UX after first run
+- 🖥️ **Interactive Streamlit interface**
 
-Built with Python + Streamlit + scikit-learn + OpenAI.
+---
 
-🚀 What this project does
+## 🖥️ User Interface Preview
 
-This agent answers business questions about customer churn, for example:
+### Ask a business question
+![Ask a question](assets/screenshots/ui-question.png)
 
-What are the strongest predictors of churn?
+### AI-generated answer
+![Agent answer](assets/screenshots/ui-answer.png)
 
-Which customers are at highest risk and why?
+### Structured evidence & risk analysis
+![Structured evidence](assets/screenshots/ui-evidence.png)
 
-What retention actions should we prioritize?
+### Downloadable business report
+![Download report](assets/screenshots/ui-report-download.png)
 
-It:
+---
 
-Loads and profiles customer data
+## 🧠 How It Works
 
-Trains and selects a churn prediction model
+1. **Load & profile data**
+2. **Preprocess and engineer features**
+3. **Train & select the best ML model**
+4. **Segment customers by churn risk**
+5. **Build structured evidence**
+6. **Use an LLM to answer business questions**
+7. **Generate a downloadable report**
 
-Segments customers into low / medium / high risk
+The **ML pipeline runs once** and is cached.  
+Each new question only triggers **LLM reasoning**, making the app fast and responsive.
 
-Builds structured evidence (tables + charts)
+---
 
-Uses an LLM to generate data-backed business insights
+## 🛠️ Tech Stack
 
-Generates a downloadable executive-ready report
+- **Python**
+- **Pandas / NumPy**
+- **Scikit-learn**
+- **Streamlit**
+- **Altair**
+- **OpenAI API**
+- **Markdown reports**
 
-🧠 Architecture Overview
+---
 
-src/
-├── agent.py                # Orchestrates the full analysis pipeline
-├── data/
-│   ├── loader.py           # Data loading
-│   ├── profiler.py         # Data overview & statistics
-│   └── preprocessing.py   # Feature engineering
-├── modeling/
-│   ├── trainer.py          # Model training & selection
-│   └── risk.py             # Risk segmentation logic
-├── reasoning/
-│   ├── evidence.py         # Structured evidence builder
-│   └── llm_reasoner.py     # LLM-based business reasoning
-├── reporting/
-│   └── report.py           # Markdown report generator
-└── interface.py            # Streamlit UI
+## ▶️ How to Run Locally
 
-🖥️ User Interface
+### 1. Clone the repository
 
-Built with Streamlit, the UI provides:
+```bash
+git clone https://github.com/<your-username>/telco-churn-agent.git
+cd telco-churn-agent
 
-Natural-language question input
+### 2. Create virtual environment
 
-Fast responses after first run (cached analysis)
-
-Clear tabs:
-
-Answer (LLM reasoning)
-
-Structured Evidence (tables + charts)
-
-Downloadable Report
-
-Business-friendly visualizations:
-
-Risk segmentation
-
-Churn probability vs actual churn
-
-Key churn drivers
-
-⚡ Performance & UX
-
-First run: slower (data + model + risk + evidence built)
-
-Next questions: fast (reuse cached analysis, only LLM runs)
-
-This mirrors real production analytics systems.
-
-🛠️ Installation
-1. Clone the repository
-
-git clone https://github.com/your-username/customer-churn-agent.git
-cd customer-churn-agent
-
-2. Create virtual environment
-
+```bash
 python -m venv venv
+venv\Scripts\activate   # Windows
+# source venv/bin/activate  # macOS/Linux
 
-Activate it:
+### 3. Install dependencies
 
-Windows
-
-venv\Scripts\activate
-
-macOS / Linux
-
-source venv/bin/activate
-
-3. Install dependencies
+```bash
 pip install -r requirements.txt
 
-🔐 Environment variables
+### 4. Configure environment variables
 
-This project uses the OpenAI API.
-
-Create .env file
+```bash
 cp .env.example .env
 
+Add your OpenAI API key to .env:
 
-Then edit .env and add your key:
-
+```bash
 OPENAI_API_KEY=your_api_key_here
 
+### 5. Run the app
 
-❗ Never commit .env to GitHub
+```bash
+streamlit run interface.py
 
-▶️ Run the app
-streamlit run src/interface.py
+📑 **Example Business Questions**
 
+*What features are the strongest predictors of churn?*
 
-The app will open automatically in your browser.
+*Which customers should we prioritize for retention?*
 
-📄 Generated Report
+*How can we improve retention among short-term contracts?*
 
-The agent can generate a Markdown report containing:
+⚖️ **Ethics & Responsible AI**
 
-Executive summary
+This project follows responsible AI principles:
 
-Risk segmentation
+No personal decisions without human oversight
 
-Key churn drivers
+Clear separation between **correlation** and **causation**
 
-Model performance
+Transparency of model limitations
 
-Actionable recommendations
+See ETHICS.md for details.
 
-Assumptions & limitations
+📌 **Disclaimer**
 
-Ready to be shared with:
+This project is for educational and portfolio purposes.
+Insights should be validated with real business experiments before production use.
 
-marketing
+👤 **Author: Anastasiya Nalivaika**
 
-product
+Built as a **final portfolio project** demonstrating:
 
-leadership
+ML engineering
 
-🤖 How much “AI” is here?
+Business analytics
 
-Approximate breakdown:
+AI reasoning
 
-ML / data science: ~60%
-
-LLM reasoning (AI): ~25%
-
-Visualization & UX: ~15%
-
-The LLM does not replace analytics — it interprets evidence, just like a senior analyst.
-
-⚠️ Assumptions & Limitations
-
-Based on historical data
-
-Feature importance ≠ causation
-
-Customer IDs may appear as predictors (dataset artifact)
-
-Recommendations should be validated via A/B tests
-
-📌 Use cases
-
-Marketing retention strategy
-
-Product pricing analysis
-
-Executive churn reporting
-
-AI + analytics portfolio project
-
-🧭 Ethics & Responsible AI
-
-See ETHICS.md
- for:
-
-data usage principles
-
-model limitations
-
-responsible deployment guidance
-
-⭐ Why this project matters
-
-This is not a toy notebook.
-It demonstrates:
-
-production-style ML pipelines
-
-LLMs used responsibly (reasoning, not hallucination)
-
-real business framing
-
-strong UX for non-technical users
+Product-oriented thinking
+```bash
+git clone https://github.com/<your-username>/telco-churn-agent.git
+cd telco-churn-agent
