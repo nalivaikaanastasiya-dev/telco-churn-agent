@@ -67,36 +67,42 @@ Each new question only triggers **LLM reasoning**, making the app fast and respo
 
 ### 1. Clone the repository
 
-```bash
+```
 git clone https://github.com/<your-username>/telco-churn-agent.git
 cd telco-churn-agent
+```
 
 ### 2. Create virtual environment
 
-```bash
+```
 python -m venv venv
 venv\Scripts\activate   # Windows
 # source venv/bin/activate  # macOS/Linux
+```
 
 ### 3. Install dependencies
 
-```bash
+```
 pip install -r requirements.txt
+```
 
 ### 4. Configure environment variables
 
-```bash
+```
 cp .env.example .env
+```
 
 Add your OpenAI API key to .env:
 
-```bash
+```
 OPENAI_API_KEY=your_api_key_here
+```
 
 ### 5. Run the app
 
-```bash
+```
 streamlit run interface.py
+```
 
 📑 **Example Business Questions**
 
@@ -134,6 +140,3 @@ Business analytics
 AI reasoning
 
 Product-oriented thinking
-```bash
-git clone https://github.com/<your-username>/telco-churn-agent.git
-cd telco-churn-agent
